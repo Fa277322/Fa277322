@@ -1,5 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome to my profile!&fontSize=70&animation=fadeIn&fontAlignY=35" />
-
 ### Hi there 👋
 
 <div align="center">
