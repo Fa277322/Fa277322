@@ -20,6 +20,9 @@
     <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat" alt="Linux">
     <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white&style=flat" alt="Android">
     <img src="https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white&style=flat" alt="iOS">
+    <img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=white&style=flat" alt="Kali Linux">
+    <img src="https://img.shields.io/badge/CentOS-262577?logo=centos&logoColor=white&style=flat" alt="CentOS">
+    <img src="https://img.shields.io/badge/Windows%20Server-0078D4?logo=windows&logoColor=white&style=flat" alt="Windows Server">
 </p>
 
 ### Languages & Frameworks
@@ -32,6 +35,7 @@
     <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white&style=flat" alt="Java">
     <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat" alt="Python">
     <img src="https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white&style=flat" alt="Shell">
+    <img src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white&style=flat" alt="SQL">
 </p>
 
 ### Tools & Self-Hosting
@@ -43,6 +47,13 @@
     <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?logo=oracle&logoColor=white&style=flat" alt="Oracle Cloud">
     <img src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=flat" alt="VS Code">
     <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat" alt="Git">
+</p>
+
+### Other
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?logo=adobephotoshop&logoColor=white&style=flat" alt="Adobe Photoshop">
+    <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?logo=adobepremierepro&logoColor=white&style=flat" alt="Adobe Premiere Pro">
 </p>
 
 ### My GitHub Stats
