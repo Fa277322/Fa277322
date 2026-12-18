@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Fa277322&fontSize=70&animation=fadeIn&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome to my profile!&fontSize=70&animation=fadeIn&fontAlignY=35" />
 
 ### Hi there 👋
 
@@ -85,10 +85,6 @@
         <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Fa277322/Fa277322/output/github-contribution-grid-snake.svg">
     </picture>
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
-
-[![GitHub 活动图](https://github-readme-activity-graph.vercel.app/graph?username=Fa277322&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
 
