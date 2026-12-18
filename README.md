@@ -64,8 +64,8 @@
 ### My GitHub Stats
 
 <div align="center">
-    <img height="137px" src="https://github-readme-stats.blog.cmliussss.com/api?username=Fa277322&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite&locale=cn" alt="GitHub 统计数据" />
-    <img height="137px" src="https://github-readme-stats.blog.cmliussss.com/api/top-langs/?username=Fa277322&hide_title=true&hide_border=true&layout=compact&langs_count=8&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite&locale=cn" alt="常用语言" /><br>
+    <img height="137px" src="https://github-readme-stats-git-master-nudttan91s-projects.vercel.app/api?username=Fa277322&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" alt="GitHub 统计数据" />
+    <img height="137px" src="https://github-readme-stats-git-master-nudttan91s-projects.vercel.app/api/top-langs/?username=Fa277322&hide_title=true&hide_border=true&layout=compact&langs_count=8&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" alt="常用语言" /><br>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
