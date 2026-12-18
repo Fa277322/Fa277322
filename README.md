@@ -59,7 +59,7 @@
   <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?logo=adobepremierepro&logoColor=white&style=flat" alt="Adobe Premiere Pro Badge">
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
+<img width="100%" height="6" src="./assets/hr.svg" />
 
 ### My GitHub Stats
 
@@ -68,7 +68,7 @@
     <img height="180" src="https://github-readme-stats-git-master-nudttan91s-projects.vercel.app/api/top-langs/?username=Fa277322&hide_title=true&hide_border=true&layout=compact&langs_count=8&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" alt="常用语言" /><br>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
+<img width="100%" height="6" src="./assets/hr.svg" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fa277322/Fa277322/main/profile-3d-contrib/profile-night-rainbow.svg" />
@@ -76,7 +76,7 @@
   <img alt="3d contribution graph" src="https://raw.githubusercontent.com/Fa277322/Fa277322/main/profile-3d-contrib/profile-night-rainbow.svg" />
 </picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
+<img width="100%" height="6" src="./assets/hr.svg" />
 
 <div align="center">
     <picture>
@@ -86,7 +86,7 @@
     </picture>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=6" />
+<img width="100%" height="6" src="./assets/hr.svg" />
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,vue,html,css,java,py,bash,mysql,git,docker,cloudflare,vscode&perline=12" /><br>
