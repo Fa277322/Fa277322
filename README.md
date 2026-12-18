@@ -64,3 +64,19 @@
 </div>
 
 [![GitHub 活动图](https://github-readme-activity-graph.vercel.app/graph?username=Fa277322&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+### Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fa277322/Fa277322/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fa277322/Fa277322/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Fa277322/Fa277322/output/github-contribution-grid-snake.svg">
+</picture>
+
+### 3D Contribution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fa277322/Fa277322/main/profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fa277322/Fa277322/main/profile-3d-contrib/profile-gitblock.svg">
+  <img alt="3d contribution graph" src="https://raw.githubusercontent.com/Fa277322/Fa277322/main/profile-3d-contrib/profile-night-rainbow.svg">
+</picture>
