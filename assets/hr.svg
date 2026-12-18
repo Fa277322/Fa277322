@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="6" viewBox="0 0 1200 6" preserveAspectRatio="none">
+  <style>
+    .flow { animation: move 2.5s linear infinite; }
+    @keyframes move {
+      from { transform: translateX(0); }
+      to { transform: translateX(-600px); }
+    }
+  </style>
   <defs>
-    <linearGradient id="rainbow" x1="0" y1="0" x2="0.5" y2="0" spreadMethod="repeat">
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ea6161"/>
       <stop offset="0.17" stop-color="#ffc64d"/>
       <stop offset="0.34" stop-color="#fffc4d"/>
@@ -8,8 +15,11 @@
       <stop offset="0.68" stop-color="#4dfcff"/>
       <stop offset="0.85" stop-color="#c64dff"/>
       <stop offset="1" stop-color="#ea6161"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="0.5 0" dur="2.5s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="6" rx="3" fill="url(#rainbow)"/>
+  <g class="flow">
+    <rect x="0" y="0" width="600" height="6" fill="url(#rainbow)"/>
+    <rect x="600" y="0" width="600" height="6" fill="url(#rainbow)"/>
+    <rect x="1200" y="0" width="600" height="6" fill="url(#rainbow)"/>
+  </g>
 </svg>
