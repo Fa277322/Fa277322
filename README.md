@@ -63,8 +63,6 @@
     <img src="https://github-readme-stats.blog.cmliussss.com/api/top-langs/?username=Fa277322&layout=compact&locale=cn" alt="常用语言" />
 </div>
 
-[![GitHub 活动图](https://github-readme-activity-graph.vercel.app/graph?username=Fa277322&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 ### Contribution Snake
 
 <picture>
