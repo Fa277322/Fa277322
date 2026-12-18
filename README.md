@@ -1,4 +1,12 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome to my profile!&fontSize=70&animation=fadeIn&fontAlignY=35" />
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+  <img alt="Hi, I'm Fa277322, a tinkerer. Self-hosting, AI tools, open source." src="./assets/typing-light.svg" width="760" />
+</picture>
+
+</div>
 
 ### Hi there 👋
 
